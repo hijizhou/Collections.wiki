@@ -1,6 +1,5 @@
-Welcome to the Collections wiki!
 
-# Tools
+# Note-taking
 
 ***
 
